@@ -1,0 +1,58 @@
+=====================================
+ INSIDER THREAT MODEL REPORT
+=====================================
+
+Dataset shape:     (118614, 22)
+Training samples:  94891
+Test samples:      23723
+
+MODEL PERFORMANCE
+-------------------------------------
+Accuracy:           0.9703
+Precision (weighted): 0.9695
+Recall    (weighted): 0.9703
+F1 Score  (weighted): 0.9698
+ROC-AUC:              0.9813
+
+MALICIOUS CLASS METRICS
+-------------------------------------
+Precision (class 1): 0.7402
+Recall    (class 1): 0.6915
+F1 Score  (class 1): 0.7150
+
+CONFUSION MATRIX
+-------------------------------------
+True Positive:  883
+True Negative:  22136
+False Positive: 310
+False Negative: 394
+
+CLASSIFICATION BREAKDOWN
+-------------------------------------
+              precision    recall  f1-score   support
+
+           0       0.98      0.99      0.98     22446
+           1       0.74      0.69      0.71      1277
+
+    accuracy                           0.97     23723
+   macro avg       0.86      0.84      0.85     23723
+weighted avg       0.97      0.97      0.97     23723
+
+=====================================
+ TOP 10 THREAT INDICATORS
+=====================================
+                    feature  importance
+         total_files_burned    0.242533
+        total_printed_pages    0.135866
+   employee_seniority_years    0.079723
+          num_unique_campus    0.046080
+num_printed_pages_off_hours    0.044501
+                num_entries    0.034708
+    employee_classification    0.030329
+          burned_from_other    0.023113
+       entry_during_weekend    0.016966
+   employee_campus_Campus C    0.016822
+
+=====================================
+ END OF REPORT
+=====================================
